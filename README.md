@@ -12,7 +12,7 @@ Transform → Clean, join & aggregate 96,470 orders with PySpark
 Load → Delta tables ready for dashboarding
 
 ## 📊 Dashboard
-👉 [View Live Dashboard](<paste your Databricks dashboard link here>)
+👉 [View Live Dashboard](<https://dbc-7d658eec-9aed.cloud.databricks.com/dashboardsv3/01f16e575bad1a989f27eec4b67742db/published?o=7474649649771216>)
 
 ## 💡 Key Findings
 - 🥇 São Paulo accounts for the highest revenue at **R$5.7M**
